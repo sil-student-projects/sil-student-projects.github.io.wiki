@@ -1,5 +1,3 @@
-# SIL Student Projects #
-
 ## SBU Projects 2015 - 2016 Reference ##
 
 ### SIL-A: Realtime Dictionary ###
