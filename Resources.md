@@ -10,3 +10,7 @@ Project descriptions
  * [rapid words collection](http://rapidwords.net/)
 * [typesetting/publishing](https://docs.google.com/document/d/1aCJKYoU82qwUzHEt8NzarRXnv2BgfLEnNw_WgAhMiWc/edit#heading=h.kpbq685lomp4)
  * [requirements from a brainstorming session] (https://docs.google.com/document/d/1pD3R7mu2HugNSL4Oc52_zQ9V2nOLDkRa8tpZoOdtsvU/edit)
+
+AngularJS
+* codecademy [AngularJS track](https://www.codecademy.com/en/courses/learn-angularjs)
+* w3schools [AngularJS tutorial](http://www.w3schools.com/angular/) 
