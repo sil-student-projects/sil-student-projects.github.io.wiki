@@ -7,5 +7,6 @@ Get started with flowdock
 
 Project descriptions
 * [realtime dictionary](https://docs.google.com/document/d/12uX1LuJFE99dZ_maUZT0R-_BOSkrWq20xRZ7gS0ft58/edit) 
+ * [rapid words collection](http://rapidwords.net/)
 * [typesetting/publishing](https://docs.google.com/document/d/1aCJKYoU82qwUzHEt8NzarRXnv2BgfLEnNw_WgAhMiWc/edit#heading=h.kpbq685lomp4)
  * [requirements from a brainstorming session] (https://docs.google.com/document/d/1pD3R7mu2HugNSL4Oc52_zQ9V2nOLDkRa8tpZoOdtsvU/edit)
