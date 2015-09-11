@@ -15,3 +15,4 @@ AngularJS
 * [angularjs.org](angularjs.org) from the authors. Read everything you can find on this site.
 * codecademy [AngularJS track](https://www.codecademy.com/en/courses/learn-angularjs)
 * w3schools [AngularJS tutorial](http://www.w3schools.com/angular/) 
+* Angular Javascript [Documentation](https://docs.angularjs.org/guide/introduction)
