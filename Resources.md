@@ -12,5 +12,6 @@ Project descriptions
  * [requirements from a brainstorming session] (https://docs.google.com/document/d/1pD3R7mu2HugNSL4Oc52_zQ9V2nOLDkRa8tpZoOdtsvU/edit)
 
 AngularJS
+* [angularjs.org](angularjs.org) from the authors. Read everything you can find on this site.
 * codecademy [AngularJS track](https://www.codecademy.com/en/courses/learn-angularjs)
 * w3schools [AngularJS tutorial](http://www.w3schools.com/angular/) 
