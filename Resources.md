@@ -21,4 +21,4 @@ Vagrant
 * setup [tutorial] (https://www.youtube.com/watch?v=FSxS6iPJMFw)
 
 API's 
-* [This] is a one stop shop for learning/using various API's (https://devdocs.io)
+* [This] (https://devdocs.io) is a one stop shop for learning/using various API's 
