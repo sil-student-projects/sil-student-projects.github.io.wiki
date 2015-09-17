@@ -1,4 +1,4 @@
-The development environment is provided in a virtual machine, which will include all the software you need and runs in virtual box. You need to install virtual box - a virtualizer, which allows you to run another operating system inside a host operating system giving your the illusion that you have another computer.
+The development environment is provided in a virtual machine, which will include all the software you need and runs in virtual box. You need to install virtual box - a virtualizer software, which allows you to run another operating system inside a host operating system giving you the illusion that you have another computer.
 
 Vagrant is a program that helps setup the virtual machine for development, so you need to install vagrant too.
 
