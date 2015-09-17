@@ -3,6 +3,7 @@ The development environment is provided in a virtual machine, which will include
 Vagrant is a program that helps setup the virtual machine for development, so you need to install vagrant too.
 
 Follow the following steps to setup your environment:
+
 0. Download the Vagrant file http://downloads.sil.org/vagrant/Vagrantfile and re-download it if it has been updated.
 0. Run `vagrant up` to start the virtual machine. This command will follow the Vargrantfile file to download the virtual machine (base box) if it hasn't done so and invoke scripts to setup software on the virtual machine.
 0. Run `vagrant halt` to stop the virtual machine.
