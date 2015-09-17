@@ -22,3 +22,7 @@ Vagrant
 
 API's 
 * [This] (https://devdocs.io) is a one stop shop for learning/using various API's 
+
+Operational Transformation
+* [Google Wave: Live collaborative editing](https://youtu.be/3ykZYKCK7AM)
+* [Google Wave Operational Transformation (white paper)](http://wave-protocol.googlecode.com/hg/whitepapers/operational-transform/operational-transform.html)
