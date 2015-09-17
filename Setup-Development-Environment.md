@@ -1,1 +1,1 @@
-# Download the http://downloads.sil.org/vagrant/Vagrantfile
+0. Download the http://downloads.sil.org/vagrant/Vagrantfile
