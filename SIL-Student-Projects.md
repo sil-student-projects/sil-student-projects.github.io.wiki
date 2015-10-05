@@ -21,6 +21,8 @@ Product Owner: Cambell Prince
 * The [Trello board](https://trello.com/b/1Z0Bm7l7/web-typesetting)
 * The Github [repository](https://github.com/sil-student-projects/web-scriptureforge)
 
+[Weekly plans](https://docs.google.com/document/d/1V9CZktE7lK47M-jPkIvSYDKpzHZKMFCHwIYLy4Eh1dg/edit)
+
 Primary repository branches.  See also the Github workflow below.
 
 * Primary development branch `master-typesetting`
@@ -88,5 +90,4 @@ Summary:
 * Wait for the build server to build it, and pass judgement.
 * Have a teammate review your code. LGTM is fine (Looks Good To Me).
 * Then merge.
-
 
