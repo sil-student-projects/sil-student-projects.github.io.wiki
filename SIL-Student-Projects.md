@@ -12,6 +12,8 @@ Primary repository branches.  See also the Github workflow below.
 * Primary development branch `master`
 * Live branch `live`
 
+[Weekly plans](https://docs.google.com/document/d/1pssalEkgqm2YiFagVFK9EbtjmeZCXseFYGunyyCvMHQ/edit?usp=sharing)
+
 ### SIL-B: Web Typesetting ###
 Product Owner: Cambell Prince
 
@@ -86,6 +88,5 @@ Summary:
 * Wait for the build server to build it, and pass judgement.
 * Have a teammate review your code. LGTM is fine (Looks Good To Me).
 * Then merge.
-
 
 
