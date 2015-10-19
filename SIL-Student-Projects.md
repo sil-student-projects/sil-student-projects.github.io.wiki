@@ -1,5 +1,17 @@
 ## SBU Projects 2015 - 2016 Reference ##
+### SIL-A: Realtime Dictionary ###
+Product Owner: Cambell Prince
 
+* The Flowdock [flow](https://www.flowdock.com/app/palaso/real-time-dictionary)
+* The [Trello board](https://trello.com/b/xb6QKMie/realtime-dictionary)
+* The Github [repository](https://github.com/sil-student-projects/realtimelexicon)
+
+Primary repository branches.  See also the Github workflow below.
+
+* Primary development branch `master`
+* Live branch `live`
+
+[Weekly plans](https://docs.google.com/document/d/1pssalEkgqm2YiFagVFK9EbtjmeZCXseFYGunyyCvMHQ/edit?usp=sharing)
 
 
 ### SIL-B: Web Typesetting ###
