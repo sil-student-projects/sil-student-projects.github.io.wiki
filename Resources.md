@@ -17,6 +17,11 @@ AngularJS
 * w3schools [AngularJS tutorial](http://www.w3schools.com/angular/) 
 * Angular Javascript [Documentation](https://docs.angularjs.org/guide/introduction)
 
+Javascript
+* [Introduction and more by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [Object-oriented JavaScript by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+* w3schools [JavaScript reference](http://www.w3schools.com/js/)
+
 Vagrant
 * setup [tutorial] (https://www.youtube.com/watch?v=FSxS6iPJMFw)
 
