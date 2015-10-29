@@ -20,6 +20,8 @@ AngularJS
 Javascript
 * [Introduction and more by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [Object-oriented JavaScript by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+* [OOP in JavaScript](http://javascriptissexy.com/oop-in-javascript-what-you-need-to-know)
+* [Udacity course on Object-Oriented JavaScript](https://www.udacity.com/course/object-oriented-javascript--ud015)
 * w3schools [JavaScript reference](http://www.w3schools.com/js/)
 
 Vagrant
