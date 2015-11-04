@@ -12,6 +12,7 @@ Primary repository branches.  See also the Github workflow below.
 * Live branch `live`
 
 [Weekly plans](https://docs.google.com/document/d/1pssalEkgqm2YiFagVFK9EbtjmeZCXseFYGunyyCvMHQ/edit?usp=sharing)
+
 [Sponsor meeting notes](https://docs.google.com/document/d/1Km9JnbJveQQehDYmYfDwzHeKtdqP9gMEOxtl_Q42_jc/edit?usp=sharing)
 ### SIL-B: Web Typesetting ###
 Product Owner: Cambell Prince
