@@ -23,6 +23,7 @@ Product Owner: Cambell Prince
 
 [Weekly plans](https://docs.google.com/document/d/1V9CZktE7lK47M-jPkIvSYDKpzHZKMFCHwIYLy4Eh1dg/edit)
 
+[Shared folder](https://drive.google.com/folderview?id=0B4kWgYRUt1VVc3E2cmtIVnZLcTQ&usp=sharing_eid&ts=564a4bc1)
 
 Primary repository branches.  See also the Github workflow below.
 
@@ -91,4 +92,3 @@ Summary:
 * Wait for the build server to build it, and pass judgement.
 * Have a teammate review your code. LGTM is fine (Looks Good To Me).
 * Then merge.
-
