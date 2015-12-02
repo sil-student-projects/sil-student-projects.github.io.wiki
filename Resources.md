@@ -24,6 +24,9 @@ Javascript
 * [Udacity course on Object-Oriented JavaScript](https://www.udacity.com/course/object-oriented-javascript--ud015)
 * w3schools [JavaScript reference](http://www.w3schools.com/js/)
 
+ShareJS
+* [future plan for ShareJS](http://josephg.com/blog/forki/) 
+
 Vagrant
 * setup [tutorial] (https://www.youtube.com/watch?v=FSxS6iPJMFw)
 
