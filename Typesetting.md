@@ -1,1 +1,0 @@
-This page is for the SIL-B typesetting project.
